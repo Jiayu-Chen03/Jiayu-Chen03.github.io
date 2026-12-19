@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 320" font-family="Arial, sans-serif" text-anchor="middle" font-size="20" fill="#24364a">
+  <title>Sparse Evolution candidate search</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#536b80"/></marker>
+    <g id="frames" stroke="currentColor" stroke-width="16" stroke-dasharray="13 4"><path d="M0 0h134"/></g>
+    <g id="preview">
+      <rect width="52" height="40" fill="#cfe7f8" stroke="#3883b4" rx="3"/>
+      <path d="M1 32L17 18 31 28 40 23 51 31V39H1Z" fill="#659c85"/>
+    </g>
+    <g id="row">
+      <use xlink:href="#frames" x="27" color="#9dbedb"/>
+      <path d="M173 0h35M363 0h35" stroke="#536b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <use xlink:href="#frames" x="218" color="#e1e8ee"/>
+    </g>
+  </defs>
+  <g font-weight="bold"><text x="94" y="34">Warm-up</text><text x="285" y="34">Keyframes</text><text x="490" y="34">Preview ranking</text></g>
+  <rect x="12" y="122" width="576" height="54" rx="7" fill="#ecf7f1" stroke="#399274" stroke-dasharray="6 4" stroke-width="2"/>
+  <use xlink:href="#row" y="79"/><use xlink:href="#row" y="149"/><use xlink:href="#row" y="219"/>
+  <path d="M235 79h49M269 149h49M286 219h49" stroke="#286ca9" stroke-width="16" stroke-dasharray="13 4"/>
+  <g transform="translate(416 59)">
+    <use xlink:href="#preview"/><use xlink:href="#preview" y="70"/><use xlink:href="#preview" y="140"/>
+    <g fill="#edaa3a"><circle cx="12" cy="12" r="6"/><circle cx="28" cy="81" r="6"/><circle cx="42" cy="156" r="6"/></g>
+    <g fill="#a6bbc9"><rect x="65" y="14" width="55" height="12"/><rect x="65" y="154" width="35" height="12"/></g>
+    <rect x="65" y="84" width="94" height="12" fill="#298768"/>
+  </g>
+  <path d="M14 258H586" stroke="#ccdae5"/>
+  <text x="145" y="296" font-weight="bold" fill="#237257">Selected candidate</text>
+  <path d="M260 289h52" stroke="#536b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <use xlink:href="#frames" transform="translate(334 289) scale(1.7 1.4)" color="#399274"/>
+</svg>
